@@ -748,6 +748,7 @@ Les meilleurs h du monde 🌎🧤🏆`,
             {
               id: "Red planet",
               name: "Red planet 🔴",
+              outOfStock: true, // Produit indisponible : aucune commande possible
               flag: "🇺🇸",
               farm: "LIQUID 🔱🇺🇸🥷",
               type: "Wpff",
