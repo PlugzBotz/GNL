@@ -832,6 +832,7 @@ Les meilleurs h du monde 🌎🧤🏆`,
             {
               id: "purplecream",
               name: "Puple Cream 🟣",
+              outOfStock: true, // Produit indisponible : aucune commande possible
               flag: "🇺🇸",
               farm: "QUALITY CAN YOU TASTE 🇺🇸",
               type: "Static",
@@ -850,6 +851,7 @@ Les meilleurs h du monde 🌎🧤🏆`,
             {
               id: "amareto",
               name: "Amaretto 🍸",
+              outOfStock: true, // Produit indisponible : aucune commande possible
               flag: "🇺🇸",
               farm: "QUALITY CAN YOU TASTE 🇺🇸",
               type: "Static",
