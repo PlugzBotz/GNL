@@ -121,7 +121,7 @@ document.addEventListener("DOMContentLoaded", function () {
           icon: "🪐",
           badgeText: "SS / FFS / 120u • 6 références",
           products: [
-            {
+           /*  {
               id: "hashburger 120u",
               name: "Hashburger 120µ 🍔",
               outOfStock: true, // Produit indisponible : aucune commande possible
@@ -138,7 +138,7 @@ document.addEventListener("DOMContentLoaded", function () {
                   price: 30,
                 },
               ],
-            },
+            }, */
               {
               id: "Black Cherry",
               name: "Black Cherry Gelato 🍒",
@@ -331,9 +331,10 @@ document.addEventListener("DOMContentLoaded", function () {
                 },
               ],
             },
-            {
+           /*  {
               id: "anonymuz-tropicali",
               name: "Tropicali 🏝️🍹",
+                            outOfStock: true, // Produit indisponible : aucune commande possible
               flag: "🇲🇦",
               farm: "ANONYMUZ FARMZ 🧙🧞‍♂️",
               type: "Fresh Frozen 🧊",
@@ -352,7 +353,7 @@ document.addEventListener("DOMContentLoaded", function () {
                   price: 90,
                 },
               ],
-            },
+            }, */
             {
               id: "tropicali",
               name: "Tropicali 🌵",
@@ -745,7 +746,7 @@ Les meilleurs h du monde 🌎🧤🏆`,
           icon: "🇺🇸",
           badgeText: "Wpff • 1 références",
           products: [
-            {
+           /*  {
               id: "Red planet",
               name: "Red planet 🔴",
               outOfStock: true, // Produit indisponible : aucune commande possible
@@ -763,7 +764,7 @@ Les meilleurs h du monde 🌎🧤🏆`,
                   price: 30,
                 },
               ],
-            },
+            }, */
             /* {
               id: "liquid-Gas Light 💡",
               outOfStock: true, // Produit indisponible : aucune commande possible
@@ -829,7 +830,7 @@ Les meilleurs h du monde 🌎🧤🏆`,
           icon: "🇺🇸",
           badgeText: "Static • 2 référence",
           products: [
-            {
+           /*  {
               id: "purplecream",
               name: "Puple Cream 🟣",
               outOfStock: true, // Produit indisponible : aucune commande possible
@@ -847,8 +848,8 @@ Les meilleurs h du monde 🌎🧤🏆`,
                   price: 30,
                 },
               ],
-            },
-            {
+            }, */
+           /*  {
               id: "amareto",
               name: "Amaretto 🍸",
               outOfStock: true, // Produit indisponible : aucune commande possible
@@ -866,7 +867,7 @@ Les meilleurs h du monde 🌎🧤🏆`,
                   price: 30,
                 },
               ],
-            },
+            }, */
             /* {
               id: "quality-berry-white",
               outOfStock: true, // Produit indisponible : aucune commande possible
@@ -1123,7 +1124,7 @@ Les meilleurs h du monde 🌎🧤🏆`,
           icon: "🇺🇸",
           badgeText: "Bags • 2 références",
           products: [
-            {
+           /*  {
               id: "tidebanger",
               name: "Tidebanger",
               outOfStock: true, // Produit indisponible : aucune commande possible
@@ -1151,7 +1152,7 @@ L’élite du game 🎮🧨🌊🧙‍♂️🔮`,
                   price: 300,
                 },
               ],
-            },
+            }, */
             /* {
               id: "flashbang",
               name: "Flashbang",
@@ -1182,7 +1183,7 @@ L’élite du game 🎮🧨🌊🧙‍♂️🔮`,
                 },
               ],
             }, */
-            {
+          /*   {
               id: "antidote",
               name: "Antidote",
               outOfStock: true, // Produit indisponible : aucune commande possible
@@ -1210,7 +1211,7 @@ L’élite du game 🎮🧨🌊🧙‍♂️🔮`,
                   price: 300,
                 },
               ],
-            },
+            }, */
             /* {
               id: "riptide",
               name: "Riptide",
