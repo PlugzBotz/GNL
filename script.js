@@ -33,6 +33,184 @@ document.addEventListener("DOMContentLoaded", function () {
       productCount: 24,
       farmCount: 12,
       farms: [
+          {
+          id: "Nova farm",
+          name: "Nova farm 👨‍🌾",
+          icon: "💎",
+          badgeText: "Frozen • 1 référence",
+          products: [
+            {
+              id: "invidia",
+              name: "invidia",
+              flag: "💎",
+              farm: "Nova farm 👨‍🌾",
+              type: "Static",
+              image: "ProductIN.png",
+              video: "VideoIN.mp4",
+              description:
+                ``,
+              promoEligible: false,
+              tarifs: [
+                 {
+                  weight: "2g",
+                  price: 30,
+                },
+                {
+                  weight: "10g",
+                  price: 140,
+                },
+               
+              ],
+            },
+          ],
+        }, 
+          {
+          id: "MT Riff static",
+          name: "MT Riff 🐪",
+          icon: "🇲🇦",
+          badgeText: "static • 1 référence",
+          products: [
+            {
+              id: "blue zushi",
+              name: "blue zushi",
+              flag: "🇲🇦",
+              farm: "MT Riff 🐪",
+              type: "Static",
+              image: "ProductBZ.png",
+              video: "VideoBZ.mp4",
+              description:
+                ``,
+              promoEligible: false,
+              tarifs: [
+                 {
+                  weight: "2g",
+                  price: 50,
+                },
+                {
+                  weight: "10g",
+                  price: 220,
+                },
+               
+              ],
+            },
+          ],
+        }, 
+          {
+          id: "SanFranHashco",
+          name: "SanFranHashco 🌉",
+          icon: "🗽",
+          badgeText: "Hash & Co • 1 référence",
+          products: [
+            {
+              id: "biscotti",
+              name: "biscotti",
+              flag: "🗽",
+              farm: "SanFranHashco 🌉",
+              type: "Static Sift",
+              image: "ProductBS.png",
+              video: "VideoBS.mp4",
+              description:
+                ``,
+              promoEligible: false,
+              tarifs: [
+                {
+                  weight: "1g",
+                  price: 30,
+                },
+                {
+                  weight: "10g",
+                  price: 300,
+                },
+               
+              ],
+            },
+          ],
+        }, 
+          {
+          id: "caliplates Dry",
+          name: "Caliplates Dry 🌴🧨",
+          icon: "🍬",
+          badgeText: "Dry • 1 référence",
+          products: [
+            {
+              id: "bubbleberry",
+              name: "bubbleberry",
+              flag: "🍬",
+              farm: "Caliplates 🌴🧨",
+              type: "Dry",
+              image: "ProductBLB.png",
+              video: "VideoBLB.mp4",
+              description:
+                `🇺🇸 CALI PLATES – NOT JUST HASH, IT’S A STANDARD. 🇺🇸`,
+              promoEligible: false,
+              tarifs: [
+                {
+                  weight: "2g",
+                  price: 50,
+                },
+                {
+                  weight: "10g",
+                  price: 250,
+                },
+               
+              ],
+            },
+          ],
+        }, 
+          {
+          id: "caliplates",
+          name: "Caliplates Frozen 🌴🧊",
+          icon: "🧊",
+          badgeText: "Frozen • 2 référence",
+          products: [
+            {
+              id: "Lantz",
+              name: "Lantz",
+              flag: "🧊",
+              farm: "Caliplates 🌴🧊",
+              type: "Frozen",
+              image: "ProductLZ.png",
+              video: "VideoLZ.mp4",
+              description:
+                `🇺🇸 CALI PLATES – NOT JUST HASH, IT’S A STANDARD. 🇺🇸`,
+              promoEligible: false,
+              tarifs: [
+                {
+                  weight: "1g",
+                  price: 30,
+                },
+                {
+                  weight: "10g",
+                  price: 300,
+                },
+               
+              ],
+            },
+            {
+              id: "blueberry cruffin",
+              name: "blueberry cruffin",
+              flag: "🧊",
+              farm: "Caliplates 🌴🧊",
+              type: "Frozen",
+              image: "ProductBLC.png",
+              video: "VideoBLC.mp4",
+              description:
+                `🇺🇸 CALI PLATES – NOT JUST HASH, IT’S A STANDARD. 🇺🇸`,
+              promoEligible: false,
+              tarifs: [
+                {
+                  weight: "1g",
+                  price: 30,
+                },
+                {
+                  weight: "10g",
+                  price: 300,
+                },
+               
+              ],
+            },
+          ],
+        }, 
         {
           id: "No Farm 🍯",
           name: "No Farm 🍯",
@@ -457,38 +635,6 @@ document.addEventListener("DOMContentLoaded", function () {
             }, */
           ],
         },
-
-        /*  {
-          id: "caliplates",
-          name: "Caliplates 🌴🧨",
-          icon: "🍬",
-          badgeText: "Single Source • 1 référence",
-          products: [
-            {
-              id: "zuru",
-              name: "Zuru 🫎",
-              flag: "🍬",
-              farm: "Caliplates 🌴🧨",
-              type: "Single Source",
-              image: "ProductZU.png",
-              video: "VideoZU.mov",
-              description:
-                `🇺🇸 CALI PLATES – NOT JUST HASH, IT’S A STANDARD. 🇺🇸
-Quand on parle de la scène américaine, certains noms se démarquent. CALI PLATES fait partie de ces noms qui attirent l’attention des passionnés de hash.
-💎 Une identité californienne. 🔥 Un univers premium. 🌴 Une signature inspirée de la West Coast. 🏆 Une marque qui revendique sa place dans la culture américaine du hash.
-
-L’élite du game 🎮🌴🇺🇸📍🌎🧤🤯`,
-              promoEligible: false,
-              tarifs: [
-                {
-                  weight: "1g",
-                  price: 30,
-                },
-               
-              ],
-            },
-          ],
-        }, */
          /* {
           id: "no-farm",
           name: "Apiculteur farm 🐝🍯",
@@ -565,7 +711,7 @@ L’élite du game 🎮🌴🇺🇸📍🌎🧤🤯`,
               ],
             },
           ],
-        }, */
+        }, 
          /* {
           id: "Mousseux Premium ⭐️⭐️⭐️⭐️⭐️",
           name: "Mousseux Premium ⭐️⭐️⭐️⭐️⭐️",
@@ -1552,7 +1698,7 @@ L’élite du game 🎮🧨🌊🧙‍♂️🔮`,
   // Ainsi, le sélecteur reste à jour quand les produits changent.
   const anonymuzPackProducts = appData
     .find(category => category.id === "RESINE")?.farms
-    ?.find(farm => ["anonymuz", "Calimousse"].includes(farm.id))?.products || [];
+    ?.find(farm => ["caliplates Dry","caliplates","Nova farm","MT Riff static","SanFranHashco"].includes(farm.id))?.products || [];
   const anonymuzPackOptions = (typeLabel) => anonymuzPackProducts
     .filter(product => !product.outOfStock && String(product.type || "").toLowerCase().includes(typeLabel))
     .map(product => ({ id: product.id, name: product.name, productId: product.id }));
@@ -1773,7 +1919,7 @@ L’élite du game 🎮🧨🌊🧙‍♂️🔮`,
       `<button type="button" class="o68-farm-card ${discoveryFarm === "ALL" ? "active" : ""}" data-discovery-farm="ALL" aria-pressed="${discoveryFarm === "ALL"}"><span class="o68-farm-placeholder">✦</span><strong>TOUTES LES FARMS</strong><small>Voir tout</small></button>`,
       ...filteredFarms.map(
         (f) =>
-          `<button type="button" class="o68-farm-card ${discoveryFarm === f.id ? "active" : ""} ${["anonymuz", "Calimousse"].includes(f.id) ? "o68-new-farm" : ""}" data-discovery-farm="${escapeHtml(f.id)}" aria-pressed="${discoveryFarm === f.id}">${["anonymuz", "Calimousse"].includes(f.id) ? '<span class="o68-new-badge" aria-label="Nouveautés">NEW</span>' : ""}${discoveryFarmVisual(f)}<strong>${escapeHtml(f.name)}</strong><small>${f.id === PACK_FARM_ID ? "2 PACKS" : `${f.products.length} réf.`}</small></button>`,
+          `<button type="button" class="o68-farm-card ${discoveryFarm === f.id ? "active" : ""} ${["caliplates Dry","caliplates","Nova farm","MT Riff static","SanFranHashco"].includes(f.id) ? "o68-new-farm" : ""}" data-discovery-farm="${escapeHtml(f.id)}" aria-pressed="${discoveryFarm === f.id}">${["caliplates Dry","caliplates","Nova farm","MT Riff static","SanFranHashco"].includes(f.id) ? '<span class="o68-new-badge" aria-label="Nouveautés">NEW</span>' : ""}${discoveryFarmVisual(f)}<strong>${escapeHtml(f.name)}</strong><small>${f.id === PACK_FARM_ID ? "2 PACKS" : `${f.products.length} réf.`}</small></button>`,
       ),
     ].join("");
     const search = discoverySearch.toLocaleLowerCase("fr-FR");
@@ -1822,7 +1968,7 @@ L’élite du game 🎮🧨🌊🧙‍♂️🔮`,
             </span>
           </button>`;
         }
-        const heading = `<div class="o68-farm-group-heading">${discoveryFarmVisual(farm)}<strong>${escapeHtml(farm.name)}</strong>${["anonymuz", "Calimousse"].includes(farm.id) ? '<span class="o68-new-badge o68-new-badge-inline" aria-label="Nouveautés">NEW</span>' : ""}<small>${products.length} produit${products.length > 1 ? "s" : ""}</small></div>`;
+        const heading = `<div class="o68-farm-group-heading">${discoveryFarmVisual(farm)}<strong>${escapeHtml(farm.name)}</strong>${["caliplates Dry","caliplates","Nova farm","MT Riff static","SanFranHashco"].includes(farm.id) ? '<span class="o68-new-badge o68-new-badge-inline" aria-label="Nouveautés">NEW</span>' : ""}<small>${products.length} produit${products.length > 1 ? "s" : ""}</small></div>`;
         const cards = products
           .map((product) => {
             const minPrice = Math.min(
